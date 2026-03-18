@@ -1,0 +1,14 @@
+
+opengenera2.tar.bz2
+iso
+snap4.tar.gz
+
+.vagrant
+opengenera-ubuntu-8.04.4-base.box
+ubuntu-7.10-server-amd64.box
+snap4/Genera-8-5.vlod
+snap4/VLM_debugger
+snap4/genera
+img/cidata.iso
+img/genera.img
+/opengenera2.tar.gz
